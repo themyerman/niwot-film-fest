@@ -539,3 +539,7 @@ footer .wrap {
   color: var(--accent);
   margin-bottom: .5rem;
 }
+
+/* ── Program page: more room before each section heading ── */
+
+.program-page section { padding: 4rem 0 2rem; }
