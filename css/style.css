@@ -525,3 +525,17 @@ footer .wrap {
 @media (max-width: 600px) {
   .img-float { float: none; width: 100%; margin: 1rem 0; }
 }
+
+/* ── Film listings: title, filmmaker, blurb ── */
+
+.film {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.film:last-child { border-bottom: none; }
+.film h3 { margin-bottom: .25rem; }
+.film-maker {
+  font-size: .9375rem;
+  color: var(--accent);
+  margin-bottom: .5rem;
+}
