@@ -543,3 +543,23 @@ footer .wrap {
 /* ── Program page: more room before each section heading ── */
 
 .program-page section { padding: 4rem 0 2rem; }
+
+/* ── Home: festival details beside the poster ── */
+
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2.5rem;
+  align-items: center;
+}
+.feature-poster { display: block; }
+.feature-poster img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  box-shadow: 0 .5rem 1.5rem rgba(26,23,20,.15);
+}
+@media (max-width: 700px) {
+  .feature { grid-template-columns: 1fr; gap: 1.5rem; }
+  .feature-poster { max-width: 340px; }
+}
